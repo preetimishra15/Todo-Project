@@ -1,0 +1,6 @@
+D:\Millicent Projects\Todolist\Todolist\bin\Debug\Todolist.exe.config
+D:\Millicent Projects\Todolist\Todolist\bin\Debug\Todolist.exe
+D:\Millicent Projects\Todolist\Todolist\bin\Debug\Todolist.pdb
+D:\Millicent Projects\Todolist\Todolist\obj\Debug\Todolist.csprojResolveAssemblyReference.cache
+D:\Millicent Projects\Todolist\Todolist\obj\Debug\Todolist.exe
+D:\Millicent Projects\Todolist\Todolist\obj\Debug\Todolist.pdb
